@@ -28,7 +28,7 @@ Built for growth marketers, SEO specialists, performance marketers, agencies, an
 - [Use cases](#use-cases)
 - [Security and safety model](#security-and-safety-model)
 - [FAQ](#faq)
-- [About the author — Duan Digi](#about-the-author--duan-digi)
+- [About the author](#about-the-author)
 - [Contributing and community](#contributing-and-community)
 - [License](#license)
 
@@ -169,20 +169,11 @@ No. High-impact actions are turned into approval cards that a named human must a
 **Does it only work in Claude Code?**
 No. It follows the open Agent Skills structure and works in any Agent Skills–compatible client.
 
-## About the author — Duan Digi
+## About the author
 
-**Duandigi Growth Marketing Skills** is created and maintained by **Duan Digi** (Hoàng Văn Duẩn) — a growth marketer with **10+ years in digital marketing and SEO**.
+Hoàng Văn Duẩn (Duẩn Digi) is the founder of Duẩn Digi and Growth Marketing Manager at CNK Consulting Vietnam, based in Ho Chi Minh City. In digital marketing since 2014 and SEO since 2016, he helps SMEs in Singapore, Europe and the US grow through technical SEO, AI Search visibility and content systems.
 
-Duẩn currently works as a **Marketing Manager** (with SEO as a core specialty) and brings hands-on operating experience across **e-commerce, print-on-demand (POD), and niche affiliate sites** since 2014. His focus is **growth SEO, inbound and content strategy, and performance-marketing systems for small and medium businesses** — a business-first, in-the-trenches approach rather than pure theory.
-
-He shares practical growth and SEO playbooks at **[duandigi.com](https://duandigi.com)**.
-
-- 🌐 Website: [duandigi.com](https://duandigi.com)
-- 💼 LinkedIn: [linkedin.com/in/duandigi](https://linkedin.com/in/duandigi)
-- 🐦 X (Twitter): [x.com/duandigiseo](https://x.com/duandigiseo)
-- 📘 Facebook: [facebook.com/duandizi](https://facebook.com/duandizi)
-- ✍️ Medium: [medium.com/@duandigi](https://medium.com/@duandigi)
-- 🐙 GitHub: [github.com/duandigi](https://github.com/duandigi)
+Website: [https://duandigi.com](https://duandigi.com) · LinkedIn: [https://www.linkedin.com/in/duandigi](https://www.linkedin.com/in/duandigi) · Medium: [https://medium.com/@duandigi](https://medium.com/@duandigi) · GitHub: [https://github.com/duandigi](https://github.com/duandigi)
 
 If this project helps your growth work, a ⭐ on the repo is appreciated and helps others discover it.
 
